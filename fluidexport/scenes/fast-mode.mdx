@@ -1,0 +1,32 @@
+<GameScene zoom={6}>
+  <IsometricCamera yaw="225" pitch="30" />
+
+  {/* The working line: adapter, interface, transposer, tank. */}
+  <Block id="OpenComputers:adapter" x="3" y="0" z="0" />
+  <Block id="ae2fc:fluid_interface" x="2" y="0" z="0" />
+  <Block id="OpenComputers:transposer" x="1" y="0" z="0" />
+  <Block id="gregtech:super_tank_hv" x="0" y="0" z="0" p:facing="north" />
+
+  {/* OpenComputers cable joining the transposer, both adapters and computer. */}
+  <Block id="OpenComputers:cable" x="1" y="1" z="0" />
+  <Block id="OpenComputers:cable" x="1" y="2" z="0" />
+  <Block id="OpenComputers:cable" x="2" y="1" z="0" />
+  <Block id="OpenComputers:cable" x="3" y="1" z="0" />
+  <Block id="OpenComputers:case3" x="4" y="0" z="0" p:facing="north" />
+  <Block id="OpenComputers:screen3" x="4" y="1" z="0" p:facing="north" />
+
+  {/* The export bus shares a cell with its ME cable and faces down into the
+      tank. Adapter 2 touches that cable. Both ME cables are one network. */}
+  <Block id="appliedenergistics2:glass_cable" x="2" y="0" z="-1" connect="north" />
+  <Block id="appliedenergistics2:glass_cable" x="0" y="1" z="0" connect="north" />
+  <Block id="ae2fc:part_fluid_export" x="0" y="1" z="0" p:facing="down" />
+  <Block id="OpenComputers:adapter" x="0" y="2" z="0" />
+
+  <BlockAnnotation x="3" y="0" z="0" color="#8fd3ff">Adapter 1</BlockAnnotation>
+  <BlockAnnotation x="2" y="1" z="0" color="#cccccc">OC cable</BlockAnnotation>
+  <BlockAnnotation x="2" y="0" z="0" color="#c9a0ff">ME Dual Interface</BlockAnnotation>
+  <BlockAnnotation x="0" y="2" z="0" color="#8fd3ff">Adapter 2</BlockAnnotation>
+  <BlockAnnotation x="0" y="1" z="0" color="#c9a0ff">ME Fluid Export Bus on an ME cable</BlockAnnotation>
+  <BlockAnnotation x="0" y="0" z="0" color="#7cf29a">Super Tank, output facing away from the bus</BlockAnnotation>
+  <BlockAnnotation x="1" y="0" z="0" color="#8fd3ff">Transposer</BlockAnnotation>
+</GameScene>

@@ -1,0 +1,95 @@
+{
+  "OpenComputers:adapter": {
+    "source": "OpenComputers common/block/Adapter.scala",
+    "network": ["oc"],
+    "boxes": [
+      {"from": [0, 0, 0], "to": [16, 16, 16], "faces": {"ends": "opencomputers:blocks/AdapterTop", "side": "opencomputers:blocks/AdapterSide"}}
+    ]
+  },
+  "OpenComputers:transposer": {
+    "source": "OpenComputers client/renderer/block/Transposer.scala",
+    "network": ["oc"],
+    "boxes": [
+      {"from": [0, 0, 0], "to": [7, 7, 7], "faces": {"ends": "opencomputers:blocks/TransposerTop", "side": "opencomputers:blocks/TransposerSide"}},
+      {"from": [0, 0, 9], "to": [7, 7, 16], "faces": {"ends": "opencomputers:blocks/TransposerTop", "side": "opencomputers:blocks/TransposerSide"}},
+      {"from": [0, 9, 0], "to": [7, 16, 7], "faces": {"ends": "opencomputers:blocks/TransposerTop", "side": "opencomputers:blocks/TransposerSide"}},
+      {"from": [0, 9, 9], "to": [7, 16, 16], "faces": {"ends": "opencomputers:blocks/TransposerTop", "side": "opencomputers:blocks/TransposerSide"}},
+      {"from": [9, 0, 0], "to": [16, 7, 7], "faces": {"ends": "opencomputers:blocks/TransposerTop", "side": "opencomputers:blocks/TransposerSide"}},
+      {"from": [9, 0, 9], "to": [16, 7, 16], "faces": {"ends": "opencomputers:blocks/TransposerTop", "side": "opencomputers:blocks/TransposerSide"}},
+      {"from": [9, 9, 0], "to": [16, 16, 7], "faces": {"ends": "opencomputers:blocks/TransposerTop", "side": "opencomputers:blocks/TransposerSide"}},
+      {"from": [9, 9, 9], "to": [16, 16, 16], "faces": {"ends": "opencomputers:blocks/TransposerTop", "side": "opencomputers:blocks/TransposerSide"}},
+      {"from": [0, 0, 7], "to": [5, 5, 9], "faces": {"ends": "opencomputers:blocks/TransposerTop", "side": "opencomputers:blocks/TransposerSide"}},
+      {"from": [0, 7, 0], "to": [5, 9, 5], "faces": {"ends": "opencomputers:blocks/TransposerTop", "side": "opencomputers:blocks/TransposerSide"}},
+      {"from": [7, 0, 0], "to": [9, 5, 5], "faces": {"ends": "opencomputers:blocks/TransposerTop", "side": "opencomputers:blocks/TransposerSide"}},
+      {"from": [0, 11, 7], "to": [5, 16, 9], "faces": {"ends": "opencomputers:blocks/TransposerTop", "side": "opencomputers:blocks/TransposerSide"}},
+      {"from": [0, 7, 11], "to": [5, 9, 16], "faces": {"ends": "opencomputers:blocks/TransposerTop", "side": "opencomputers:blocks/TransposerSide"}},
+      {"from": [7, 0, 11], "to": [9, 5, 16], "faces": {"ends": "opencomputers:blocks/TransposerTop", "side": "opencomputers:blocks/TransposerSide"}},
+      {"from": [11, 0, 7], "to": [16, 5, 9], "faces": {"ends": "opencomputers:blocks/TransposerTop", "side": "opencomputers:blocks/TransposerSide"}},
+      {"from": [11, 7, 0], "to": [16, 9, 5], "faces": {"ends": "opencomputers:blocks/TransposerTop", "side": "opencomputers:blocks/TransposerSide"}},
+      {"from": [7, 11, 0], "to": [9, 16, 5], "faces": {"ends": "opencomputers:blocks/TransposerTop", "side": "opencomputers:blocks/TransposerSide"}},
+      {"from": [11, 11, 7], "to": [16, 16, 9], "faces": {"ends": "opencomputers:blocks/TransposerTop", "side": "opencomputers:blocks/TransposerSide"}},
+      {"from": [11, 7, 11], "to": [16, 9, 16], "faces": {"ends": "opencomputers:blocks/TransposerTop", "side": "opencomputers:blocks/TransposerSide"}},
+      {"from": [7, 11, 11], "to": [9, 16, 16], "faces": {"ends": "opencomputers:blocks/TransposerTop", "side": "opencomputers:blocks/TransposerSide"}},
+      {"from": [1, 1, 1], "to": [15, 15, 15], "faces": {"ends": "opencomputers:blocks/TransposerTop", "side": "opencomputers:blocks/TransposerSide"}}
+    ]
+  },
+  "OpenComputers:cable": {
+    "source": "OpenComputers client/renderer/block/Cable.scala, default color LightGray",
+    "network": ["oc"],
+    "boxes": [
+      {"from": [6, 6, 6], "to": [10, 10, 10], "faces": {"all": {"texture": "opencomputers:blocks/CablePart", "tint": "#ababab"}}}
+    ],
+    "arm": {"from": [6, 6, 0], "to": [10, 10, 6], "faces": {"all": {"texture": "opencomputers:blocks/CablePart", "tint": "#ababab"}}},
+    "plug": {"from": [5, 5, 0], "to": [11, 11, 1], "faces": {"all": {"texture": "opencomputers:blocks/CableCap", "tint": "#ababab"}}}
+  },
+  "OpenComputers:case3": {
+    "source": "OpenComputers common/block/Case.scala, tier 3 tint from Color.byTier",
+    "network": ["oc"],
+    "front": "south",
+    "boxes": [
+      {"from": [0, 0, 0], "to": [16, 16, 16], "faces": {"ends": {"texture": "opencomputers:blocks/CaseTop", "tint": "#66ffff"}, "south": [{"texture": "opencomputers:blocks/CaseFront", "tint": "#66ffff"}, "opencomputers:blocks/CaseFrontOn"], "north": {"texture": "opencomputers:blocks/CaseBack", "tint": "#66ffff"}, "side": {"texture": "opencomputers:blocks/CaseSide", "tint": "#66ffff"}}}
+    ]
+  },
+  "OpenComputers:screen3": {
+    "source": "OpenComputers common/block/Screen.scala, single block, tier 3 tint",
+    "network": ["oc"],
+    "front": "south",
+    "boxes": [
+      {"from": [0, 0, 0], "to": [16, 16, 16], "faces": {"south": {"texture": "opencomputers:blocks/screen/f", "tint": "#66ffff"}, "north": {"texture": "opencomputers:blocks/screen/b", "tint": "#66ffff"}, "all": {"texture": "opencomputers:blocks/screen/b2", "tint": "#66ffff"}, "side": {"texture": "opencomputers:blocks/screen/b2", "tint": "#66ffff"}}}
+    ]
+  },
+  "ae2fc:fluid_interface": {
+    "source": "AE2FluidCraft-Rework BlockFluidInterface.java; in game: ME Dual Interface",
+    "network": ["me"],
+    "boxes": [
+      {"from": [0, 0, 0], "to": [16, 16, 16], "faces": {"all": "ae2fc:blocks/fluid_interface"}}
+    ]
+  },
+  "ae2fc:part_fluid_export": {
+    "source": "AE2 PartBaseExportBus.renderStatic; shares a cell with an ME cable",
+    "front": "north",
+    "boxes": [
+      {"from": [4, 4, 2], "to": [12, 12, 4], "faces": {"side": "appliedenergistics2:blocks/PartExportSides", "north": "ae2fc:blocks/fluid_export_face", "south": "appliedenergistics2:blocks/PartMonitorBack"}},
+      {"from": [5, 5, 1], "to": [11, 11, 2], "faces": {"side": "appliedenergistics2:blocks/PartExportSides", "north": "ae2fc:blocks/fluid_export_face", "south": "appliedenergistics2:blocks/PartMonitorBack"}},
+      {"from": [6, 6, 0], "to": [10, 10, 1], "faces": {"side": "appliedenergistics2:blocks/PartExportSides", "north": "ae2fc:blocks/fluid_export_face", "south": "appliedenergistics2:blocks/PartMonitorBack"}},
+      {"from": [6, 6, 4], "to": [10, 10, 5], "faces": {"side": "appliedenergistics2:blocks/PartMonitorSidesStatus", "ends": "appliedenergistics2:blocks/PartMonitorSidesStatus", "south": "appliedenergistics2:blocks/PartMonitorBack"}},
+      {"from": [6, 6, 5], "to": [10, 10, 6], "faces": {"all": "appliedenergistics2:blocks/ItemPart.CableGlass"}}
+    ]
+  },
+  "appliedenergistics2:glass_cable": {
+    "source": "AE2 PartCable.renderStatic, uncolored (Fluix)",
+    "network": ["me"],
+    "boxes": [
+      {"from": [6, 6, 6], "to": [10, 10, 10], "faces": {"all": "appliedenergistics2:blocks/ItemPart.CableGlass"}}
+    ],
+    "arm": {"from": [6, 6, 0], "to": [10, 10, 6], "faces": {"all": "appliedenergistics2:blocks/ItemPart.CableGlass"}},
+    "plug": {"from": [5, 5, 0], "to": [11, 11, 4], "faces": {"all": "appliedenergistics2:blocks/ItemPart.CableCovered"}}
+  },
+  "gregtech:super_tank_hv": {
+    "source": "GT5-Unofficial MTEDigitalTankBase.getTexture, Textures.MACHINE_CASINGS; the front is the output face",
+    "front": "north",
+    "boxes": [
+      {"from": [0, 0, 0], "to": [16, 16, 16], "faces": {"up": ["gregtech:blocks/iconsets/MACHINE_HV_TOP", "gregtech:blocks/iconsets/OVERLAY_QTANK", "gregtech:blocks/iconsets/OVERLAY_QTANK_GLOW"], "down": "gregtech:blocks/iconsets/MACHINE_HV_BOTTOM", "north": ["gregtech:blocks/iconsets/MACHINE_HV_SIDE", "gregtech:blocks/iconsets/OVERLAY_PIPE"], "side": "gregtech:blocks/iconsets/MACHINE_HV_SIDE"}}
+    ]
+  }
+}

@@ -85,12 +85,15 @@ of the file.
 
 ## Good to know
 
-- The interface briefly pulls out more than you asked for. The rest goes back into
-  the network when the export ends.
-- **If the computer loses power while the export bus is running, the bus keeps
-  filling the tank.** Running `fluidexport` again turns it off.
-- The export bus GUI can still show a fluid after the script cleared the slot. That
-  is a display bug in the game. Check whether the tank level is still rising.
+> [!NOTE]
+> - The interface briefly pulls out more than you asked for, and the rest goes back
+>   into the network when the export ends. **The ME system must be able to accept the
+>   returned fluid**, so leave some free space for it. Otherwise the fluid stays in the
+>   interface until there is room.
+> - **If the computer loses power while the export bus is running, the bus keeps
+>   filling the tank.** Running `fluidexport` again turns it off.
+> - The export bus GUI can still show a fluid after the script cleared the slot. That
+>   is a display bug in the game. Check whether the tank level is still rising.
 
 ## Troubleshooting
 

@@ -26,6 +26,8 @@ run in game, not on this machine.
   least one scene. Use the `render-scene` skill. Re-render when the setup changes.
 - Use American spelling everywhere (liter, canceled, gray, center): docs, comments, code
   and on-screen text. Names from an API, a mod or a texture stay as they are.
+- Call the setup section "Example Setup". A scene shows one possible layout, so put the
+  actual restrictions in a GitHub note block (`> [!NOTE]`) below it.
 - Update this file when you learn something the next agent would otherwise have to
   rediscover.
 

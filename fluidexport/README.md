@@ -14,24 +14,31 @@ Quantum Tank.
 
 Written for GTNH 2.9.0, and checked against the mod sources of 2.9.0 and 2.9.3.
 
-## Setup
+## Example Setup
 
 ![Basic setup](scenes/basic.png)
 
-These four must sit in a straight line, each touching the next:
-
-    [Adapter][ME Dual Interface][Transposer][Super Tank]
-
-| Block | Notes |
+| Block | Purpose |
 |---|---|
-| ME Dual Interface | The full block, not the panel. Needs power, a channel, and at least one unconfigured fluid slot. |
-| Transposer | Touches both the interface and the tank. |
-| Super Tank | Its output must be facing away from the transposer (any other side works). Turn auto-output and voiding off. |
-| Adapter | Touches the interface. |
+| ME Dual Interface | Takes the fluid out of the ME network. |
+| Transposer | Moves the exact amount from the interface into the tank. |
+| Super Tank | Receives the fluid. A Quantum Tank works too. |
+| Adapter | Lets the computer control the interface and read the ME network. |
 | Computer | OpenOS, a graphics card, a screen and a keyboard. Tier 2 is enough, the pictures show tier 3. |
 
-Join the computer, adapter and transposer with OpenComputers cable. No adapter is
-needed on the ME Controller or on the tank.
+No adapter is needed on the ME Controller or on the tank.
+
+> [!NOTE]
+> The blocks can be arranged differently, as long as:
+> - The **transposer touches both** the ME Dual Interface and the tank, on any two of
+>   its sides.
+> - The **adapter touches the ME Dual Interface**, on any side.
+> - The computer, adapter and transposer are joined with OpenComputers cable or touch
+>   each other.
+> - The ME Dual Interface is the **full block, not the panel**. It needs power, a
+>   channel and at least one unconfigured fluid slot.
+> - The tank's **output is facing away from the transposer** (any other side works),
+>   with auto-output and voiding turned off.
 
 ### Fast mode (optional)
 
@@ -39,14 +46,18 @@ needed on the ME Controller or on the tank.
 
 A transposer is slow (2,560 L/s for the one available in 2.9). For exports over
 192,000 L the script can let an export bus move the bulk, then finish the exact
-remainder with the transposer. Add:
+remainder with the transposer. This adds an ME Fluid Export Bus with up to 4
+Acceleration Cards, and a second adapter.
 
-- An ME Fluid Export Bus facing the tank, with the tank's output facing away from
-  the bus. It needs a channel. Leave its slots empty, the script fills them in.
-- Up to 4 Acceleration Cards in the bus. For Hyper-Acceleration or Superluminal
-  cards, raise `busMaxStep` at the top of the script first.
-- A second adapter touching the ME cable block that holds the bus, joined to the
-  OpenComputers cable.
+> [!NOTE]
+> The bus can go on any free side of the tank, as long as:
+> - The **bus faces the tank**, and the tank's **output is facing away from the bus**.
+> - The bus is on the **same ME network** as the interface and has a channel.
+> - The bus's **slots are empty**. The script fills them in.
+> - The **second adapter touches the ME cable block that holds the bus**, and is joined
+>   to the other OpenComputers blocks.
+> - `busMaxStep` at the top of the script is raised first if you use Hyper-Acceleration
+>   or Superluminal cards.
 
 | Amount | Transposer only | With 4 Acceleration Cards |
 |---|---|---|

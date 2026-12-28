@@ -2,7 +2,7 @@
 fluidexport - move an exact amount of a fluid from AE2 into a GregTech tank.
 For OpenComputers in GT New Horizons 2.9 (OpenOS).
 
-Layout (the three machines sit in a straight line, all touching):
+Example layout (other arrangements work if the same blocks touch):
 
     [Adapter][ME Dual Interface][Transposer][Super Tank]
 
